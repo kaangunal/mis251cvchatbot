@@ -1,0 +1,124 @@
+{
+  "name": "Kaan Günal",
+  "email": "gunalkaan@icloud.com",
+  "phone": "",
+  "links": [],
+  "summary": "Management Information Systems student at Boğaziçi University with experience in AI model training and evaluation across finance, coding, and analytical reasoning tasks. Also experienced in e-commerce operations and digital product content through roles at xAI, Scale AI, and Radius Computer, with an interest in product development, data-driven problem solving, and games.",
+  "categories": {
+    "ai": "AI training and evaluation",
+    "it": "IT and e-commerce",
+    "community": "Student community"
+  },
+  "experience": [
+    {
+      "role": "Post-Training AI Contributor",
+      "organization": "xAI",
+      "type": "Remote contract",
+      "start": "10/12/2025",
+      "end": "Present",
+      "category": "ai",
+      "highlights": [
+        "Worked within xAI’s post-training organization on annotation and model-improvement projects focused on web development, coding, and finance.",
+        "Annotated and evaluated web development outputs involving HTML, CSS, JavaScript, interface behavior, and implementation quality.",
+        "Contributed to coding and finance projects by assessing model responses for technical accuracy, reasoning quality, instruction compliance, and overall usefulness.",
+        "Identified errors, refined responses, and provided structured feedback to support more reliable post-trained model behavior."
+      ]
+    },
+    {
+      "role": "AI Training Contributor",
+      "organization": "Scale AI",
+      "type": "Remote contract",
+      "start": "09/2024",
+      "end": "Present",
+      "category": "ai",
+      "highlights": [
+        "Trained and evaluated AI models across finance, coding, quantitative analysis, and logical reasoning tasks.",
+        "Reviewed model-generated outputs for accuracy, consistency, and reasoning quality, identifying errors and providing structured feedback to improve performance.",
+        "Applied financial concepts, programming knowledge, and analytical problem-solving to assess complex responses and support higher-quality model behavior.",
+        "Worked across changing project requirements and workloads while consistently meeting accuracy, quality, and delivery standards."
+      ]
+    },
+    {
+      "role": "AI Training Contributor",
+      "organization": "Alignerr",
+      "type": "Remote contract",
+      "start": "02/2025",
+      "end": "06/2025",
+      "category": "ai",
+      "highlights": [
+        "Completed annotation and data-labeling tasks through Labelbox for AI training projects involving discounted cash flow and leveraged buyout analyses.",
+        "Reviewed AI-generated financial analysis outputs, identified calculation and reasoning errors, and provided structured corrections and guidance.",
+        "Evaluated response quality, methodological consistency, and adherence to project instructions to support model post-training."
+      ]
+    },
+    {
+      "role": "IT & E-Commerce Intern",
+      "organization": "Radius Computer",
+      "type": "",
+      "start": "07/2025",
+      "end": "09/2025",
+      "category": "it",
+      "highlights": [
+        "Managed and optimized product listings on rackdepo.com for server hardware and enterprise IT equipment, ensuring accuracy and consistency in categorization.",
+        "Supported content localization and contributed to interface enhancements for a planned AI-driven service landing page.",
+        "Prepared materials and coordinated activities for the European Digital Innovation Hub initiative, aligning company participation with broader digital transformation objectives.",
+        "Collaborated with the team to tailor product content to customer needs and business goals, strengthening the company’s online presence."
+      ]
+    },
+    {
+      "role": "Member",
+      "organization": "Boğaziçi University Business & Economics Club (BÜİK)",
+      "type": "",
+      "start": "10/2023",
+      "end": "06/2024",
+      "category": "community",
+      "highlights": [
+        "Contributed to club meetings and student-led business events, supporting communication and organization activities within the team."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Boğaziçi University",
+      "degree": "Bachelor of Science in Management Information Systems",
+      "start": "Sep 2021",
+      "end": "Present"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Forward Program",
+      "issuer": "McKinsey & Company",
+      "year": "2025",
+      "description": "Certificate of Completion; focused on problem solving, communication, and digital productivity."
+    }
+  ],
+  "projects": [],
+  "skills": [
+    "Python",
+    "JavaScript",
+    "HTML/CSS",
+    "Excel",
+    "Data Analysis",
+    "AI Model Evaluation",
+    "Data Annotation",
+    "Post-Training Evaluation",
+    "Finance Domain Evaluation",
+    "E-commerce Operations"
+  ],
+  "languages": [
+    { "language": "Turkish", "level": "Native" },
+    { "language": "English", "level": "Fluent" },
+    { "language": "French", "level": "Basic" }
+  ],
+  "assistant": {
+    "greeting": "Hi, I'm the assistant for Kaan's CV. Ask me about his experience, skills or education, in English or Turkish. Pick a question below or type your own.",
+    "suggestions": [
+      "Summarize Kaan's background in three sentences",
+      "What AI training and evaluation work has he done?",
+      "What did he do during his internship at Radius Computer?",
+      "Which technical skills does he list?",
+      "Kaan'ı Türkçe olarak kısaca tanıtır mısın?"
+    ]
+  }
+}

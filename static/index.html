@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaan Günal, CV and résumé assistant</title>
+  <meta name="description" content="CV of Kaan Günal, Management Information Systems student at Boğaziçi University, with an AI assistant that answers questions about his experience.">
+  <meta name="theme-color" content="#12355b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312355b'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23ffe45e'%3EKG%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400..800&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="layout">
+    <main class="cv" id="cv">
+      <p class="cv-status" id="cv-status">Loading the CV…</p>
+    </main>
+
+    <aside class="assistant" id="assistant" aria-labelledby="assistant-title">
+      <header class="assistant-head">
+        <h2 id="assistant-title">Ask about Kaan</h2>
+        <button class="assistant-close" id="assistant-close" type="button">Close</button>
+        <p>An AI assistant that answers from the CV on this page.</p>
+      </header>
+
+      <div class="messages" id="messages" role="log" aria-live="polite" aria-label="Conversation"></div>
+
+      <form class="composer" id="composer">
+        <label class="visually-hidden" for="question">Your question</label>
+        <textarea id="question" name="question" rows="1" maxlength="800" placeholder="Type your question" required></textarea>
+        <button type="submit" id="send">Send</button>
+      </form>
+      <p class="assistant-note">Answers are written by Google Gemini and can contain mistakes. The CV on this page is the source.</p>
+    </aside>
+  </div>
+
+  <button class="assistant-open" id="assistant-open" type="button">Ask about Kaan</button>
+
+  <noscript><p class="cv-status">This page needs JavaScript to show the CV and the assistant.</p></noscript>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
