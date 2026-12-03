@@ -1,0 +1,14 @@
+# Render Blueprint: one free Python web service.
+# In the Render dashboard choose New > Blueprint and pick this repository.
+services:
+  - type: web
+    name: kaan-gunal-cv
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /healthz
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false   # a secret: typed into the Render dashboard, never stored in Git
